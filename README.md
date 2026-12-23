@@ -8,8 +8,8 @@ I design, wire, and program end-to-end mechatronic systems—from custom STM32 a
 - ⚡ **Technical Lead** at **IEEE RAS**, UET Taxila
 - 🔧 Currently focused on autonomous navigation, embedded C++, multi-sensor fusion, and custom PCB hardware
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shameer-hasan-riar-110391370/)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shameer2k12@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shameer%20Hasan%20Riar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shameer-hasan-riar-110391370/)
+[![Email](https://img.shields.io/badge/Email-shameer2k12@gmail.com-EA4335?style=for-the-badge&logo=gmail)](mailto:shameer2k12@gmail.com)
 
 ---
 
